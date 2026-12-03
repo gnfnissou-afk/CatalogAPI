@@ -61,6 +61,7 @@ jobs:
       with:
         name: 'Report - Unit Tests'
         path: './TestResults/**/*.trx'
+        reporter: dotnet-trx
 
   # ============================================================
   # JOB 2 : Tests d'Intégration avec Service SQL Server
@@ -126,3 +127,4 @@ jobs:
       with:
         name: 'Report - Integration Tests'
         path: './TestResults/**/*.trx'
+        reporter: dotnet-trx
